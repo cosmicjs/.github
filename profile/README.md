@@ -1,7 +1,9 @@
 <div align="center">
-  <a href="https://www.cosmicjs.com?utm_source=github-page">
-    <img width="827" alt="Cosmic headless CMS" src="https://user-images.githubusercontent.com/1950722/229836793-0982e4bd-41e1-4efb-8f45-60758288654e.png">
+  <p align="center">
+  <a href="https://www.cosmicjs.com">
+    <img src="https://cdn.cosmicjs.com/a28c6df0-c98c-11ed-b01d-23d7b265c299-cosmicwordmarkonlight.svg" alt="Cosmic" height="50" />
   </a>
+</p>
 
   <h1>Cosmic: The AI-Native Headless CMS</h1>
 
