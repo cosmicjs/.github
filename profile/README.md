@@ -35,6 +35,7 @@
 - **AI content generation**: Generate text, images, and video directly from the dashboard or via the SDK.
 - **AI-powered CLI**: Manage content, media, deployments, and AI agents through natural language or direct commands.
 - **MCP server**: Connect Cosmic content to Claude, Cursor, and any MCP-compatible client.
+- **Scoped API tokens**: Give every app and agent only the access it needs. Drafts-only tokens let agents propose changes that wait for a person to publish.
 - **JavaScript SDK**: First-class TypeScript support for Node, browsers, and native apps.
 - **Framework agnostic**: Works with Next.js, Astro, Remix, SvelteKit, React Native, or any framework.
 
@@ -53,12 +54,14 @@ Or install the SDK in an existing project:
 npm install @cosmicjs/sdk
 ```
 
+Create a project token under **Project settings > API tokens**, limited to the Buckets and actions your app needs, and keep it on the server:
+
 ```ts
 import { createBucketClient } from "@cosmicjs/sdk";
 
 const cosmic = createBucketClient({
   bucketSlug: "your-bucket-slug",
-  readKey: "your-read-key",
+  token: process.env.COSMIC_TOKEN,
 });
 
 const { objects: posts } = await cosmic.objects
